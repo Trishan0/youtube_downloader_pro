@@ -1,2 +1,4 @@
-customtkinter
-yt-dlp
+PySide6>=6.5
+yt-dlp>=2024.12.0
+pyperclip
+pytest
